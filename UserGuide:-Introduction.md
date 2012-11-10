@@ -14,6 +14,7 @@ The LOB displays data that summarises all the outstanding bids and offers, i.e. 
 So, for example, if there are two traders each seeking to buy 30 shares in company XYZ for no more than $1.50 per share, and one trader hoping to buy 10 for a price of $1.52; and at the same time if there was one trader offering a 20 shares at $1.55 and another trader offering 50 shares at $1.62, the LOB for XYZ would look something like the one illustrated in Figure 1.1, and traders would speak of XYZ being priced at “152-55”.
 
  
+![LOB for XYZ](https://github.com/davecliff/BristolStockExchange/blob/master/wiki_images/guide_lob_xyz.png)
 
 Figure 1.1: how a limit order book (LOB) might be displayed on a trader’s screen
 

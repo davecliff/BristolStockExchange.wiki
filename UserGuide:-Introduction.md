@@ -20,4 +20,4 @@ Figure 1.1: how a limit order book (LOB) might be displayed on a trader’s scre
 The information shown on a LOB is sometimes referred to as “level 2” or “market depth” data. In contrast, “Level 1” market data just shows the price and size (quantity) for the best bid and ask, along with the price and size of the last recorded transaction, of the instrument being traded. Some people like to try their hand at “day trading” on their home PCs and they often operate with even more restricted data, such as simply whatever price the instrument was last traded at, or the mid-price, the point between the current best bid and the best ask (so in this example, the mid-price of XYZ would be $1.535). As level 2 data is what professional market traders use, that’s what you get in BSE.
 
 
-![Test Image ](http://github.com/davecliff/BristolStockExchange/blob/master/wiki_images/guide_lob_xyz.png)
+![Test Image ](https://github.com/davecliff/BristolStockExchange/blob/master/wiki_images/guide_lob_xyz.png)

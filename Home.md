@@ -10,3 +10,5 @@ User-guide content will be available below...
 
 [2. BSE and the LOB](https://github.com/davecliff/BristolStockExchange/wiki/2.-BSE-and-the-LOB)
 
+[Programming Exercise](https://github.com/davecliff/BristolStockExchange/wiki/Programming-Exercise)
+

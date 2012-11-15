@@ -12,6 +12,14 @@ User-guide content will be available below...
 
 [3. Trading Robots](https://github.com/davecliff/BristolStockExchange/wiki/3.-Trading-Robots)
 
+* [3.1 Robot "Giveaway"](https://github.com/davecliff/BristolStockExchange/wiki/3.1-Robot-%22Giveaway%22)
+
+* [3.2 Robot "ZIC"](https://github.com/davecliff/BristolStockExchange/wiki/3.2-Robot-%22ZIC%22)
+
+* [3.3 Robot "Shaver"](https://github.com/davecliff/BristolStockExchange/wiki/3.3-Robot-%22Shaver%22)
+
+* [3.4 Robot "Sniper"](https://github.com/davecliff/BristolStockExchange/wiki/3.4-Robot-%22Sniper%22)
+
 [Programming Exercise](https://github.com/davecliff/BristolStockExchange/wiki/Programming-Exercise)
 
 [References & Further Reading](https://github.com/davecliff/BristolStockExchange/wiki/References-and-Further-Reading)

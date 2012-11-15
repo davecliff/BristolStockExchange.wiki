@@ -6,7 +6,7 @@ We are in the process of moving the user-guide over to the wiki, so that it can 
 
 User-guide content will be available below...
 
-[1. Introduction](https://github.com/davecliff/BristolStockExchange/wiki/UserGuide:-Introduction)
+[1. Introduction](https://github.com/davecliff/BristolStockExchange/wiki/1.-Introduction)
 
 [2. BSE and the LOB](https://github.com/davecliff/BristolStockExchange/wiki/2.-BSE-and-the-LOB)
 

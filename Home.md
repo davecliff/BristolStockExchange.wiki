@@ -12,3 +12,5 @@ User-guide content will be available below...
 
 [Programming Exercise](https://github.com/davecliff/BristolStockExchange/wiki/Programming-Exercise)
 
+[References & Further Reading](https://github.com/davecliff/BristolStockExchange/wiki/References-and-Further-Reading)
+

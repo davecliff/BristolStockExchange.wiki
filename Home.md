@@ -20,6 +20,8 @@ User-guide content will be available below...
 
 * [3.4 Robot "Sniper"](https://github.com/davecliff/BristolStockExchange/wiki/3.4-Robot-%22Sniper%22)
 
+* [3.5 Robot "ZIP"](https://github.com/davecliff/BristolStockExchange/wiki/3.5-Robot-%22ZIP%22)
+
 [Programming Exercise](https://github.com/davecliff/BristolStockExchange/wiki/Programming-Exercise)
 
 [References & Further Reading](https://github.com/davecliff/BristolStockExchange/wiki/References-and-Further-Reading)

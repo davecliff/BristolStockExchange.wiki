@@ -10,6 +10,8 @@ User-guide content will be available below...
 
 [2. BSE and the LOB](https://github.com/davecliff/BristolStockExchange/wiki/2.-BSE-and-the-LOB)
 
+[3. Trading Robots](https://github.com/davecliff/BristolStockExchange/wiki/3.-Experimenting-with-Trading-Robots)
+
 [Programming Exercise](https://github.com/davecliff/BristolStockExchange/wiki/Programming-Exercise)
 
 [References & Further Reading](https://github.com/davecliff/BristolStockExchange/wiki/References-and-Further-Reading)

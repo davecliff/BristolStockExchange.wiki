@@ -22,6 +22,8 @@ User-guide content will be available below...
 
 * [3.5 Robot "ZIP"](https://github.com/davecliff/BristolStockExchange/wiki/3.5-Robot-%22ZIP%22)
 
+[Footnote: How realistic is all this?](https://github.com/davecliff/BristolStockExchange/wiki/Footnote:-How-realistic-is-all-this%3F)
+
 [Programming Exercise](https://github.com/davecliff/BristolStockExchange/wiki/Programming-Exercise)
 
 [References & Further Reading](https://github.com/davecliff/BristolStockExchange/wiki/References-and-Further-Reading)

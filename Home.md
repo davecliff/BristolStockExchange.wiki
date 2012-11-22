@@ -22,6 +22,8 @@ User-guide content will be available below...
 
 * [3.5 Robot "ZIP"](https://github.com/davecliff/BristolStockExchange/wiki/3.5-Robot-%22ZIP%22)
 
+[4. Altering the Market Supply and Demand](https://github.com/davecliff/BristolStockExchange/wiki/Altering-the-market-supply-and-demand-schedules)
+
 [Footnote: How realistic is all this?](https://github.com/davecliff/BristolStockExchange/wiki/Footnote:-How-realistic-is-all-this%3F)
 
 [Programming Exercise](https://github.com/davecliff/BristolStockExchange/wiki/Programming-Exercise)

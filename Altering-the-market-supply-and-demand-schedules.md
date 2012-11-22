@@ -104,7 +104,7 @@ The random nature of the inter-arrival times when timemode is 'drip-jitter'or 'd
 So, if we use the schedules shown in Snippet 4.2, resupplying every 30 seconds and with timemode set to 'drip-fixed', the kind of transaction-price time-series that we see are shown in Figure 4.7.
 
 
-![example time series](http://lscits.cs.bris.ac.uk/BSE/wiki_images/fig4.7.png)
+![example time series](http://lscits.cs.bris.ac.uk/BSE/wiki_images/TwoShock4Up.png)
   
 
 
@@ -136,11 +136,11 @@ In the current version of BSE, it is possible to introduce dynamic variation of 
 Code Snippet 4.3: setting up demand and supply schedules that are each a single constant value for all buyers and all sellers, but which are then shifted up and down over the 10 minutes of the experiment by a sine wave that grows in amplitude over time, and decreases in wavelength over time, as specified in the offset function.
 
 
+
 Figure 4.8 shows a transaction-price time series from one experiment run using the schedules set up in Snippet 4.3.
 
 
-
-![Transactions for sinusoid](http://lscits.cs.bris.ac.uk/BSE/wiki_images/fig4.8.png)
+![sinusoid](http://lscits.cs.bris.ac.uk/BSE/wiki_images/sinusoid_trans.png)
  
  
 Figure 4.8: transaction price time-series from a market where the supply and demand schedules in Snippet 4.3 are used, with 40 buyers and 40 sellers, each group divided into 10 Giveaway traders, 10 Shavers, 10 ZIC and 10 ZIP. The sinusoidal solid blue line indicates the market’s equilibrium price, the midpoint of supply and demand schedules at each time t; the crosses show individual transaction prices. 

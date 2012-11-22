@@ -24,6 +24,8 @@ User-guide content will be available below...
 
 [4. Altering the Market Supply and Demand](https://github.com/davecliff/BristolStockExchange/wiki/Altering-the-market-supply-and-demand-schedules)
 
+[5. Comparing Different Robot Traders] (https://github.com/davecliff/BristolStockExchange/wiki/Comparing-different-robot-traders)
+
 [Footnote: How realistic is all this?](https://github.com/davecliff/BristolStockExchange/wiki/Footnote:-How-realistic-is-all-this%3F)
 
 [Programming Exercise](https://github.com/davecliff/BristolStockExchange/wiki/Programming-Exercise)

@@ -23,13 +23,15 @@ The market session was then run for three simulated minutes (180 seconds) starti
 Code Snippet 5.2: running the experiment.
 
 
+![FIGURE 5.1](http://lscits.cs.bris.ac.uk/BSE/wiki_images/fig5.1.png)
  
 
 Figure 5.1: transaction-price time-series from three-way comparative test among 20 Giveaway, 20 Shaver, 20 ZIC, and 20 ZIP traders. Horizontal axis is time; vertical axis is price. 
 
 The final parameter to market_session() is the Boolean flag dump_each_trade which determines how much output is written to the data dump-file: if True, then a line of summary data is written after every trade in the market session; if False then all that is written is a line of summary data for the situation at the end of the session. 
 
- 
+
+![FIGURE 5.2](http://lscits.cs.bris.ac.uk/BSE/wiki_images/fig5.2.png) 
 
 Figure 5.2: Accumulated average profit per trader-type in the four-way comparison experiment whose transaction-price time-series was illustrated in Figure 5.1.
 

@@ -24,7 +24,9 @@ User-guide content will be available below...
 
 * [3.6 Robot "MGD"](https://github.com/davecliff/BristolStockExchange/wiki/3.6-Robot-%22MGD%22)
 
-* [3.7 Robot "AA"](https://github.com/davecliff/BristolStockExchange/wiki/3.7-Robot-%22AA%22)
+* [3.7 Robot "GDX"](https://github.com/davecliff/BristolStockExchange/wiki/3.7-Robot-%22GDX%22)
+
+* [3.8 Robot "AA"](https://github.com/davecliff/BristolStockExchange/wiki/3.8-Robot-%22AA%22)
 
 [4. Altering the Market Supply and Demand](https://github.com/davecliff/BristolStockExchange/wiki/4.-Altering-the-market-supply-and-demand)
 

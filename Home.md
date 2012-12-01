@@ -22,6 +22,10 @@ User-guide content will be available below...
 
 * [3.5 Robot "ZIP"](https://github.com/davecliff/BristolStockExchange/wiki/3.5-Robot-%22ZIP%22)
 
+* [3.6 Robot "MGD"](https://github.com/davecliff/BristolStockExchange/wiki/3.6-Robot-%22MGD%22)
+
+* [3.7 Robot "ZIP"](https://github.com/davecliff/BristolStockExchange/wiki/3.7-Robot-%22AA%22)
+
 [4. Altering the Market Supply and Demand](https://github.com/davecliff/BristolStockExchange/wiki/4.-Altering-the-market-supply-and-demand)
 
 [5. Comparing Different Robot Traders] (https://github.com/davecliff/BristolStockExchange/wiki/5.-Comparing-different-robot-traders)

@@ -34,6 +34,9 @@ User-guide content will be available below...
 
 [5. Comparing Different Robot Traders] (https://github.com/davecliff/BristolStockExchange/wiki/5.-Comparing-different-robot-traders)
 
+[Bugs, Issues, and other Features] (
+https://github.com/davecliff/BristolStockExchange/wiki/Bugs,-Known-Issues,-and-Other-Novel-Features)
+
 [Footnote: How realistic is all this?](https://github.com/davecliff/BristolStockExchange/wiki/Footnote:-How-realistic-is-all-this%3F)
 
 [Programming Exercise](https://github.com/davecliff/BristolStockExchange/wiki/Programming-Exercise)

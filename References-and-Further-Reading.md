@@ -22,7 +22,7 @@ P. Janert (2010), _Data Analysis with Open Source Tools_. O’Reilly
 
 D. Montgomery (2012), _Design and Analysis of Experiments_, 8th Edition. John Wiley.
 
-J. Rust, J. Miller, & R. Palmer (1992), “Behaviour of trading automata in a computerized double auction market” in D. Friedman & J. Rust (editors) _The Double Auction Market: Institutions, Theories, & Evidence_. Addison Wesley, pp.155-198. http://time.dufe.edu.cn/jingjiwencong/waiwenziliao/behtradingdat.pdf.
+J. Rust, J. Miller, & R. Palmer (1992), “Behaviour of trading automata in a computerized double auction market” in D. Friedman & J. Rust (editors) _The Double Auction Market: Institutions, Theories, & Evidence_. Addison Wesley, pp.155-198. http://www.santafe.edu/media/workingpapers/92-02-008.pdf .
 
 V. Smith (1962), “An experimental study of competitive market behavior” _Journal of Political Economy_, 70(2):111-137. http://www.cob.ohio-state.edu/~young_53/Smith.pdf. 
 

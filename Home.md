@@ -31,7 +31,9 @@ User-guide content will be available below...
 
 * [3.9 Robot "AA"](https://github.com/davecliff/BristolStockExchange/wiki/3.9-Robot-%22AA%22)
 
-* [3.10 Robot "PRZI"](https://github.com/davecliff/BristolStockExchange/wiki/3.9-Robot-%22PRZI%22)
+* [3.10 Robot "PRZI"](https://github.com/davecliff/BristolStockExchange/wiki/3.10-Robot-%22PRZI%22)
+
+* [3.11 Robot "PRSH"](https://github.com/davecliff/BristolStockExchange/wiki/3.11-Robot-%22PRSH%22)
 
 [4. Altering the Market Supply and Demand](https://github.com/davecliff/BristolStockExchange/wiki/4.-Altering-the-market-supply-and-demand)
 

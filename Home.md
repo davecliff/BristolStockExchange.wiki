@@ -1,11 +1,13 @@
 Welcome to the BristolStockExchange wiki.
 
-This is quite definitely under construction at the moment. The BSE user guide is available as on this GitHub repo here:
+This is the original BSE, BSE1.x, a project that started in September 2012. To keep things ultra-simple for Python novices, BSE1.x was deliberately written as a single file, BSE.py, with no run-time dependencies on any additional packages being installed (so, no calls to Numpy or Pandas, for example). It was intended to run in batch-mode, quietly pumping out CSV-format data files for later analysis. Remember, this was in the days before Jupyter notebooks. 
+
+Over the years BSE.py has grown to be more than 2000 lines of code, which is quite a lot to get your head around in a single file. And of course Jupyter notebooks are now something of a de facto standard, and Project Jupyter has taken things to another level with JupyterLab. And pretty-much anyone who uses Python is familiar with installing packages like Pandas or Seaborn, which are very stable bits of code, so it's no longer useful to assume that the code should be entirely self-contained, nor that it should all fit in a single file. So right now we're working on a refactored BSE1.x that is compatible with working practices of the 2020s: bear with us, it will be available RealSoonNow<sup>tm</sup>. 
+ 
+The original BSE user guide is available as on this GitHub repo here:
 [https://github.com/davecliff/BristolStockExchange/blob/master/BSEguide1.2e.pdf](https://github.com/davecliff/BristolStockExchange/blob/master/BSEguide1.2e.pdf).
 
-We are in the process of moving the user-guide over to the wiki, so that it can be edited by many contributors and so it can grow organically as BSE grows. We will probably still release a pdf version of the guide to mark major version-increments of BSE, but the intention is that the wiki becomes the first port of call for people wanting to understand what BSE is about, how it works, and what you can do with it.
-
-User-guide content will be available below...
+This wiki started out as that user-guide, ported over to the project's wiki, so that it could be edited by many contributors and grow organically as BSE grows. The intention is that the wiki becomes the first port of call for people wanting to understand what BSE is about, how it works, and what you can do with it.
 
 [1. Introduction](https://github.com/davecliff/BristolStockExchange/wiki/1.-Introduction)
 

@@ -15,13 +15,13 @@ This wiki started out as that user-guide, ported over to the project's wiki, so 
 
 [3. Trading Robots](https://github.com/davecliff/BristolStockExchange/wiki/3.-Trading-Robots)
 
-* [3.1 Robot "Giveaway"](https://github.com/davecliff/BristolStockExchange/wiki/3.1-Robot-%22Giveaway%22)
+* [3.1 Robot "Giveaway" (GVWY)](https://github.com/davecliff/BristolStockExchange/wiki/3.1-Robot-%22Giveaway%22)
 
 * [3.2 Robot "ZIC"](https://github.com/davecliff/BristolStockExchange/wiki/3.2-Robot-%22ZIC%22)
 
-* [3.3 Robot "Shaver"](https://github.com/davecliff/BristolStockExchange/wiki/3.3-Robot-%22Shaver%22)
+* [3.3 Robot "Shaver" (SHVR)](https://github.com/davecliff/BristolStockExchange/wiki/3.3-Robot-%22Shaver%22)
 
-* [3.4 Robot "Sniper"](https://github.com/davecliff/BristolStockExchange/wiki/3.4-Robot-%22Sniper%22)
+* [3.4 Robot "Sniper" (SNPR)](https://github.com/davecliff/BristolStockExchange/wiki/3.4-Robot-%22Sniper%22)
 
 * [3.5 Robot "ZIP"](https://github.com/davecliff/BristolStockExchange/wiki/3.5-Robot-%22ZIP%22)
 

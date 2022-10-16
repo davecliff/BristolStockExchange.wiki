@@ -41,7 +41,7 @@ This wiki started out as that user-guide, ported over to the project's wiki, so 
 
 [5. Comparing Different Robot Traders](https://github.com/davecliff/BristolStockExchange/wiki/5.-Comparing-different-robot-traders)
 
-[6. BSE output fildes](https://github.com/davecliff/BristolStockExchange/wiki/6.-BSE-output-files)
+[6. BSE output files](https://github.com/davecliff/BristolStockExchange/wiki/6.-BSE-output-files)
 
 [Bugs, Issues, and other Features](https://github.com/davecliff/BristolStockExchange/wiki/Bugs,-Known-Issues,-and-Other-Novel-Features)
 

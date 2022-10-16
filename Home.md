@@ -37,6 +37,8 @@ This wiki started out as that user-guide, ported over to the project's wiki, so 
 
 * [3.11 Robot "PRSH"](https://github.com/davecliff/BristolStockExchange/wiki/3.11-Robot-%22PRSH%22)
 
+* [3.12 Robot "PRDE"](https://github.com/davecliff/BristolStockExchange/wiki/3.12-Robot-%22PRDE%22)
+
 [4. Altering the Market Supply and Demand](https://github.com/davecliff/BristolStockExchange/wiki/4.-Altering-the-market-supply-and-demand)
 
 [5. Comparing Different Robot Traders](https://github.com/davecliff/BristolStockExchange/wiki/5.-Comparing-different-robot-traders)

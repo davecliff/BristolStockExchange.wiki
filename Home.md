@@ -1,4 +1,4 @@
-Welcome to the BristolStockExchange wiki.
+Welcome to the _Bristol Stock Exchange_ (BSE) wiki.
 
 This is the original BSE, BSE1.x, a project that started in September 2012. To keep things ultra-simple for Python novices, BSE1.x was deliberately written as a single file, BSE.py, with no run-time dependencies on any additional packages being installed (so, no calls to Numpy or Pandas, for example). It was intended to run in batch-mode, quietly pumping out CSV-format data files for later analysis. Remember, this was in the days before Jupyter notebooks. 
 

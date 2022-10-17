@@ -4,7 +4,7 @@ This is the original BSE, BSE1.x, a project that started in September 2012. To k
 
 Over the years BSE.py has grown to be more than 2000 lines of code, which is quite a lot to get your head around in a single file. And of course Jupyter notebooks are now something of a de facto standard, and Project Jupyter has taken things to another level with JupyterLab. And pretty-much anyone who uses Python is familiar with installing packages like Pandas or Seaborn, which are very stable bits of code, so it's no longer useful to assume that the code should be entirely self-contained, nor that it should all fit in a single file. So right now we're working on a refactored BSE1.x that is compatible with working practices of the 2020s: bear with us, it will be available RealSoonNow<sup>tm</sup>. 
  
-The original BSE user guide is available as on this GitHub repo here:
+The original BSE user guide from 2012 is available as on this GitHub repo here:
 [https://github.com/davecliff/BristolStockExchange/blob/master/BSEguide1.2e.pdf](https://github.com/davecliff/BristolStockExchange/blob/master/BSEguide1.2e.pdf).
 
 This wiki started out as that user-guide, ported over to the project's wiki, so that it could be edited by many contributors and grow organically as BSE grows. The intention is that the wiki becomes the first port of call for people wanting to understand what BSE is about, how it works, and what you can do with it.

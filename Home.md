@@ -39,6 +39,13 @@ This wiki started out as a verbatim copy of that user-guide, ported over to the 
 
 * [3.12 Robot "PRDE"](https://github.com/davecliff/BristolStockExchange/wiki/3.12-Robot-%22PRDE%22)
 
+* [3.13 Robot "ZIPSH"](https://github.com/davecliff/BristolStockExchange/wiki/3.13-Robot-%22ZIPSH%22)
+
+* [3.14 Robot "ZIPDE"](https://github.com/davecliff/BristolStockExchange/wiki/3.14-Robot-%22ZIPDE%22)
+
+* [3.12 Robot "MMM"](https://github.com/davecliff/BristolStockExchange/wiki/3.15-Robot-%22MMM%22)
+
+
 [4. Altering the Market Supply and Demand](https://github.com/davecliff/BristolStockExchange/wiki/4.-Altering-the-market-supply-and-demand)
 
 [5. Comparing Different Robot Traders](https://github.com/davecliff/BristolStockExchange/wiki/5.-Comparing-different-robot-traders)

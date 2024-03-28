@@ -26,7 +26,7 @@ Here is a list of some peer-reviewed research papers, and doctoral theses, that 
 
 1. D. Cliff (2023) Co-Evolution Causes Instability: Differential Evolution of ZIP Automated Traders in a Simulated Financial Market. In _Proceedings of the 35th European Modeling and Simulation Symposium (EMSS23)_. Available at SSRN: [https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4480814](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4480814)
 
-1. A.Guarino, L. Grilli, D. Santoro, F. Messina, & R. Zaccagnino (2022), To learn or not to learn? Evaluating autonomous, adaptive, automated traders in cryptocurrencies financial bubbles. _Neural Computing and Applications_, 34:20715–20756 (2022)
+1. A. Guarino, L. Grilli, D. Santoro, F. Messina, & R. Zaccagnino (2022), To learn or not to learn? Evaluating autonomous, adaptive, automated traders in cryptocurrencies financial bubbles. _Neural Computing and Applications_, 34:20715–20756 (2022)
 
 1. H. Hanifan, B. Watson, J. Cartlidge, & D. Cliff, (2021). Time Matters: Exploring the Effects of Urgency and Reaction Speed in Automated Traders. In: Rocha, A.P., Steels, L., van den Herik, J. (eds) _Agents and Artificial Intelligence: selected revised papers from ICAART 2020_. Lecture Notes in Computer Science, vol 12613. Springer. https://doi.org/10.1007/978-3-030-71158-0. [https://link.springer.com/chapter/10.1007/978-3-030-71158-0_7](https://link.springer.com/chapter/10.1007/978-3-030-71158-0_7)
 
@@ -50,9 +50,9 @@ Here is a list of some peer-reviewed research papers, and doctoral theses, that 
 
 1. D. Sawarnkatat & S. Smanchat (2022) NAGA: multi-blockchain based decentralized platform architecture for cryptocurrency payment. _International Journal of Electrical and Computer Engineering (IJECE)_, 12(4):4067-4078. [https://ijece.iaescore.com/index.php/IJECE/article/view/24782](https://ijece.iaescore.com/index.php/IJECE/article/view/24782)
 
-1. P.Shinde, I. Boukas, D. Radu, M. de Villena, & M. Amelin (2021), Analyzing Trade in Continuous Intra-Day Electricity Market: An Agent-Based Modeling Approach. _Energies_ 14, 3860. [https://www.mdpi.com/1996-1073/14/13/3860](https://www.mdpi.com/1996-1073/14/13/3860)
+1. P. Shinde, I. Boukas, D. Radu, M. de Villena, & M. Amelin (2021), Analyzing Trade in Continuous Intra-Day Electricity Market: An Agent-Based Modeling Approach. _Energies_ 14, 3860. [https://www.mdpi.com/1996-1073/14/13/3860](https://www.mdpi.com/1996-1073/14/13/3860)
 
-1. C.Van Oort, E. Ratliff-Crain, B. Tivnan, & S. Wshah (2023), Adaptive Agents and Data Quality in Agent-Based Financial Markets. Available on Arxiv: [https://arxiv.org/pdf/2311.15974.pdf](https://arxiv.org/pdf/2311.15974.pdf).
+1. C. Van Oort, E. Ratliff-Crain, B. Tivnan, & S. Wshah (2023), Adaptive Agents and Data Quality in Agent-Based Financial Markets. Available on Arxiv: [https://arxiv.org/pdf/2311.15974.pdf](https://arxiv.org/pdf/2311.15974.pdf).
 
 1. A. Wray, M. Meades, & D. Cliff (2020) Automated Creation of a High-Performing Algorithmic Trader via Deep Learning on Level-2 Limit Order Book Data. In: _Proceedings of the IEEE Symposium on Computational Intelligence in Financial Engineering (CIFEr2020)_. Available at Arxiv: [https://arxiv.org/pdf/2012.00821.pdf](https://arxiv.org/pdf/2012.00821.pdf) 
 

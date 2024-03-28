@@ -3,8 +3,16 @@ Here is a list of some peer-reviewed research papers, and doctoral theses, that 
 1. N. Alexandrov, D. Cliff, & C. Figuero, (2021) Exploring Coevolutionary Dynamics of Competitive Arms-Races Between Infinitely Diverse Heterogenous Adaptive Automated Trader-Agents. Accepted for publication at the 16th Annual Social Simulation Conference, Krakow, Poland, 20--24 September 2021., Available at SSRN: [https://ssrn.com/abstract=3901889](https://ssrn.com/abstract=3901889)
 
 1. H. Ashton (2022) _Law breaking trading algorithms: Emergence and deterrence_. PhD thesis, Department of Computer Science, University College London. Available from UCL: [https://discovery.ucl.ac.uk/id/eprint/10155509/](https://discovery.ucl.ac.uk/id/eprint/10155509/)
+ 
+1. B. Benedicto, M. Madaleno a& A. Botelho (2023) Trading robots and financial markets trading solutions: the role of experimental economics. _Journal of Investment Strategies_, 12(1):45-67.
 
-1. A. Bokhari & D. Cliff (2022) Studying Narrative Economics by Adding Continuous-Time Opinion Dynamics to an Agent-Based Model of Co-Evolutionary Adaptive Financial Markets (December 22, 2022). Available at SSRN: [https://ssrn.com/abstract=4316574](https://ssrn.com/abstract=4316574).
+1. A. Bokhari & D. Cliff (2022) Studying Narrative Economics by Adding Continuous-Time Opinion Dynamics to an Agent-Based Model of Co-Evolutionary Adaptive Financial Markets. _Proceedings of ICAART 2022._ Available at SSRN: [https://ssrn.com/abstract=4316574](https://ssrn.com/abstract=4316574).
+
+1. A. Bokhari & D. Cliff (2023) Exploring Narrative Economics: An Agent-Based Co-Evolutionary Model Featuring Nonlinear Continuous-Time Opinion Dynamics In: Rocha, A.P., Steels, L., van den Herik, J. (eds) _Agents and Artificial Intelligence: Revised Selected Papers from ICAART 2023._ Lecture Notes in Computer Science(), vol 14546. Springer, Cham. https://doi.org/10.1007/978-3-031-55326-4_19. Available from Springer: [https://link.springer.com/chapter/10.1007/978-3-031-55326-4_19](https://link.springer.com/chapter/10.1007/978-3-031-55326-4_19)
+
+1. A. Bokhari (2024) Exploring the Impact of Competing Narratives on Financial Markets I: An Opinionated Trader Agent-Based Model as a Practical Testbed. In: _Proceedings of the 16th International Conference on Agents and Artificial Intelligence (ICAART2024)_. Available from Scitepress: [https://www.scitepress.org/Papers/2024/124295/](https://www.scitepress.org/Papers/2024/124295/).
+
+1. A. Bokhari (2024) Exploring the Impact of Competing Narratives on Financial Markets II: An Opinionated Trader Agent-Based Model with Dynamic Feedback. In: _Proceedings of the 16th International Conference on Agents and Artificial Intelligence (ICAART2024)_. Available from Scitepress: [https://www.scitepress.org/Link.aspx?doi=10.5220/0012456500003636](https://www.scitepress.org/Link.aspx?doi=10.5220/0012456500003636)
 
 1. M. Borsi (2022) Imperfect Oracles: The Effect of Strategic Information on Stock Markets. In: _Proceedings of ICAART 2021_. Available on Arxiv: [https://arxiv.org/pdf/2011.10837.pdf](https://arxiv.org/pdf/2011.10837.pdf)
 

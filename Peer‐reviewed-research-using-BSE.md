@@ -18,7 +18,7 @@ Here is a list of some peer-reviewed research papers, and doctoral theses, that 
 
 1. G. Church & D. Cliff (2019) A Simulator for Studying Automated Block Trading on a Coupled Dark/Lit Financial Exchange with Reputation Tracking. In M. Affenzeller, A. Bruzzone, F. Longo, & G. Pereira (Eds.), _Proceedings of the 31st European Modelling and Simulation Symposium (EMSS2019)_ (pp. 284-293). DIME University of Genoa. Available from: [University of Bristol Open Access.](https://research-information.bris.ac.uk/ws/portalfiles/portal/210010985/ChurchCliffEMSS2019Final190711.pdf)
 
-1. A. Cismaru (2023) DeepTraderX: Challenging Conventional Trading Strategies with DeepLearning in Multi-Threaded Market Simulations. In: _Proceedings of the 16th International Conference on Agents and Artificial Intelligence (ICAART 2024) - Volume 3_, pp.412-421.
+1. A. Cismaru (2023) DeepTraderX: Challenging Conventional Trading Strategies with Deep Learning in Multi-Threaded Market Simulations. In: _Proceedings of the 16th International Conference on Agents and Artificial Intelligence (ICAART 2024) - Volume 3_, pp.412-421. Avaialble from SSRN: [https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4692622](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4692622)
 
 1. D. Cliff & M. Rollins (2020) Methods Matter: A Trading Agent with No Intelligence Routinely Outperforms AI-Based Traders. In: _Proceedings of the IEEE Symposium on Computational Intelligence in Financial Engineering (CIFEr2020)_. Available at Arxiv: [https://arxiv.org/pdf/2011.14346.pdf](https://arxiv.org/pdf/2011.14346.pdf)
 

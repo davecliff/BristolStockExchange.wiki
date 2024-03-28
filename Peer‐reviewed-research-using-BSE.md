@@ -1,9 +1,16 @@
-Here is a list of some peer-reviewed research papers, and masters and doctoral theses, that used BSE. 
+Here is a list of some peer-reviewed research papers, and doctoral theses, that used BSE as the platform for their market simulation experiments. 
 
 1. N. Alexandrov, D. Cliff, & C. Figuero, (2021) Exploring Coevolutionary Dynamics of Competitive Arms-Races Between Infinitely Diverse Heterogenous Adaptive Automated Trader-Agents. Accepted for publication at the 16th Annual Social Simulation Conference, Krakow, Poland, 20--24 September 2021., Available at SSRN: [https://ssrn.com/abstract=3901889](https://ssrn.com/abstract=3901889)
 
+1. H. Ashton (2022) _Law breaking trading algorithms: Emergence and deterrence_. PhD thesis, Department of Computer Science, University College London.
+
 1. A. Bokhari & D. Cliff (2022) Studying Narrative Economics by Adding Continuous-Time Opinion Dynamics to an Agent-Based Model of Co-Evolutionary Adaptive Financial Markets (December 22, 2022). Available at SSRN: [https://ssrn.com/abstract=4316574](https://ssrn.com/abstract=4316574).
+
+1. M. Borsi (2022) Imperfect Oracles: The Effect of Strategic Information on Stock Markets. In: Proceedings of ICAART 2021. Available on Arxiv: [https://arxiv.org/pdf/2011.10837.pdf](https://arxiv.org/pdf/2011.10837.pdf)
+
 1. G. Church & D. Cliff (2019) A Simulator for Studying Automated Block Trading on a Coupled Dark/Lit Financial Exchange with Reputation Tracking. In M. Affenzeller, A. Bruzzone, F. Longo, & G. Pereira (Eds.), _Proceedings of the 31st European Modelling and Simulation Symposium (EMSS2019)_ (pp. 284-293). DIME University of Genoa. Available from: [University of Bristol Open Access.](https://research-information.bris.ac.uk/ws/portalfiles/portal/210010985/ChurchCliffEMSS2019Final190711.pdf)
+
+1. A. Cismaru (2023) DeepTraderX: Challenging Conventional Trading Strategies with DeepLearning in Multi-Threaded Market Simulations. In: _Proceedings of the 16th International Conference on Agents and Artificial Intelligence (ICAART 2024) - Volume 3_, pp.412-421.
 
 1. D. Cliff & M. Rollins (2020) Methods Matter: A Trading Agent with No Intelligence Routinely Outperforms AI-Based Traders. In: _Proceedings of the IEEE Symposium on Computational Intelligence in Financial Engineering (CIFEr2020)_. Available at Arxiv: [https://arxiv.org/pdf/2011.14346.pdf](https://arxiv.org/pdf/2011.14346.pdf)
 
@@ -19,9 +26,17 @@ Here is a list of some peer-reviewed research papers, and masters and doctoral t
 
 1. D. Cliff (2023) Co-Evolution Causes Instability: Differential Evolution of ZIP Automated Traders in a Simulated Financial Market. In _Proceedings of the 35th European Modeling and Simulation Symposium (EMSS23)_. Available at SSRN: [https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4480814](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4480814)
 
+1. A.Guarino, L. Grilli, D. Santoro, F. Messina, & R. Zaccagnino (2022), To learn or not to learn? Evaluating autonomous, adaptive, automated traders in cryptocurrencies financial bubbles. _Neural Computing and Applications_, 34:20715–20756 (2022)
+
 1. H. Hanifan, B. Watson, J. Cartlidge, & D. Cliff, (2021). Time Matters: Exploring the Effects of Urgency and Reaction Speed in Automated Traders. In: Rocha, A.P., Steels, L., van den Herik, J. (eds) _Agents and Artificial Intelligence: selected revised papers from ICAART 2020_. Lecture Notes in Computer Science, vol 12613. Springer. https://doi.org/10.1007/978-3-030-71158-0. [https://link.springer.com/chapter/10.1007/978-3-030-71158-0_7](https://link.springer.com/chapter/10.1007/978-3-030-71158-0_7)
 
+1. G. Herbert (2023) EMSS
+
+1. C. Johnson (2023) Building Technological Improvisation Skills through Student-devised Coursework Topics. _Proceedings of the ACM Conference on Global Computing Education (CompEd2023) Vol 1,_ pages 91–97. ACM Press. [https://dl.acm.org/doi/10.1145/3576882.3617917](https://dl.acm.org/doi/10.1145/3576882.3617917)
+
 1. A. le Calvez & D. Cliff (2018) Deep Learning can Replicate Adaptive Traders in a Limit-Order-Book Financial Market. In: _Proceedings of the IEEE Symposium on Computational Intelligence in Financial Engineering (CIFEr)_, Bengaluru. [https://arxiv.org/pdf/1811.02880.pdf](https://arxiv.org/pdf/1811.02880.pdf).
+
+1. B. Liu & J. Cartlidge (2022) Nonstationary Continuum-Armed Bandit Strategies for Automated Trading in a Simulated Financial Market. In: _Proceedings of the 35th European Modeling & Simulation Symposium (EMSS2023)_. Available from Arxiv: [https://arxiv.org/pdf/2208.02901.pdf](https://arxiv.org/pdf/2208.02901.pdf)
 
 1. K. Lomas & D. Cliff (2021) Exploring Narrative Economics: An Agent-Based-Modeling Platform that Integrates Automated Traders with Opinion Dynamics. In: _Proceedings of the 13th International Conference on Agents and Artificial Intelligence (ICAART2021)_. Available at Arxiv: [https://arxiv.org/abs/2012.08840](https://arxiv.org/abs/2012.08840)
 
@@ -33,7 +48,12 @@ Here is a list of some peer-reviewed research papers, and masters and doctoral t
 
 1. D. Savidge & D. Cliff, (2023) Simulation Studies of Automated Trading Algorithms for Financial Exchanges Operating Frequent Batch Auctions. In: _Proceedings of the 35th European Modeling & Simulation Symposium (EMSS2023)_. Available at SSRN: [https://ssrn.com/abstract=4502819](https://ssrn.com/abstract=4502819)
 
+1. D. Sawarnkatat & S. Smanchat (2022) NAGA: multi-blockchain based decentralized platform architecture for cryptocurrency payment. _International Journal of Electrical and Computer Engineering (IJECE)_, 12(4):4067-4078. [https://ijece.iaescore.com/index.php/IJECE/article/view/24782](https://ijece.iaescore.com/index.php/IJECE/article/view/24782)
+
+1. P.Shinde, I. Boukas, D. Radu, M. de Villena, & M. Amelin (2021), Analyzing Trade in Continuous Intra-Day Electricity Market: An Agent-Based Modeling Approach. _Energies_ 14, 3860. [https://www.mdpi.com/1996-1073/14/13/3860](https://www.mdpi.com/1996-1073/14/13/3860)
+
+1. C.Van Oort, E. Ratliff-Crain, B. Tivnan, & S. Wshah (2023), Adaptive Agents and Data Quality in Agent-Based Financial Markets. Available on Arxiv: [https://arxiv.org/pdf/2311.15974.pdf](https://arxiv.org/pdf/2311.15974.pdf).
+
 1. A. Wray, M. Meades, & D. Cliff (2020) Automated Creation of a High-Performing Algorithmic Trader via Deep Learning on Level-2 Limit Order Book Data. In: _Proceedings of the IEEE Symposium on Computational Intelligence in Financial Engineering (CIFEr2020)_. Available at Arxiv: [https://arxiv.org/pdf/2012.00821.pdf](https://arxiv.org/pdf/2012.00821.pdf) 
 
 
- 

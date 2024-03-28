@@ -4,7 +4,7 @@ Here is a list of some peer-reviewed research papers, and doctoral theses, that 
 
 1. H. Ashton (2022) _Law breaking trading algorithms: Emergence and deterrence_. PhD thesis, Department of Computer Science, University College London. Available from UCL: [https://discovery.ucl.ac.uk/id/eprint/10155509/](https://discovery.ucl.ac.uk/id/eprint/10155509/)
  
-1. B. Benedicto, M. Madaleno a& A. Botelho (2023) Trading robots and financial markets trading solutions: the role of experimental economics. _Journal of Investment Strategies_, 12(1):45-67.
+1. B. Benedicto, M. Madaleno a& A. Botelho (2023) Trading robots and financial markets trading solutions: the role of experimental economics. _Journal of Investment Strategies_, 12(1):45-67. Available from SSRN ($$$): [https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4513847](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4513847)
 
 1. A. Bokhari & D. Cliff (2022) Studying Narrative Economics by Adding Continuous-Time Opinion Dynamics to an Agent-Based Model of Co-Evolutionary Adaptive Financial Markets. _Proceedings of ICAART 2022._ Available at SSRN: [https://ssrn.com/abstract=4316574](https://ssrn.com/abstract=4316574).
 

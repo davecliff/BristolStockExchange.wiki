@@ -2,7 +2,7 @@ Here is a list of some peer-reviewed research papers, and doctoral theses, that 
 
 1. N. Alexandrov, D. Cliff, & C. Figuero, (2021) Exploring Coevolutionary Dynamics of Competitive Arms-Races Between Infinitely Diverse Heterogenous Adaptive Automated Trader-Agents. Accepted for publication at the 16th Annual Social Simulation Conference, Krakow, Poland, 20--24 September 2021., Available at SSRN: [https://ssrn.com/abstract=3901889](https://ssrn.com/abstract=3901889)
 
-1. H. Ashton (2022) _Law breaking trading algorithms: Emergence and deterrence_. PhD thesis, Department of Computer Science, University College London.
+1. H. Ashton (2022) _Law breaking trading algorithms: Emergence and deterrence_. PhD thesis, Department of Computer Science, University College London. Available from UCL: [https://discovery.ucl.ac.uk/id/eprint/10155509/](https://discovery.ucl.ac.uk/id/eprint/10155509/)
 
 1. A. Bokhari & D. Cliff (2022) Studying Narrative Economics by Adding Continuous-Time Opinion Dynamics to an Agent-Based Model of Co-Evolutionary Adaptive Financial Markets (December 22, 2022). Available at SSRN: [https://ssrn.com/abstract=4316574](https://ssrn.com/abstract=4316574).
 

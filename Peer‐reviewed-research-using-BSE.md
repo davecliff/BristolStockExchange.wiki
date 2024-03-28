@@ -30,7 +30,7 @@ Here is a list of some peer-reviewed research papers, and doctoral theses, that 
 
 1. H. Hanifan, B. Watson, J. Cartlidge, & D. Cliff, (2021). Time Matters: Exploring the Effects of Urgency and Reaction Speed in Automated Traders. In: Rocha, A.P., Steels, L., van den Herik, J. (eds) _Agents and Artificial Intelligence: selected revised papers from ICAART 2020_. Lecture Notes in Computer Science, vol 12613. Springer. https://doi.org/10.1007/978-3-030-71158-0. [https://link.springer.com/chapter/10.1007/978-3-030-71158-0_7](https://link.springer.com/chapter/10.1007/978-3-030-71158-0_7)
 
-1. G. Herbert (2023) EMSS
+1. G. Herbert (2023) Differential Weight and Population Size of PRDE Traders: An Analysis of Their Impact on Market Dynamics. In: _Proceedings of the 15th International Conference on Agents and Artificial Intelligence (ICAART 2023) - Volume 1_, pages 135-144. Available from ScitePress: [https://www.scitepress.org/Papers/2023/118855/118855.pdf](https://www.scitepress.org/Papers/2023/118855/118855.pdf)
 
 1. C. Johnson (2023) Building Technological Improvisation Skills through Student-devised Coursework Topics. _Proceedings of the ACM Conference on Global Computing Education (CompEd2023) Vol 1,_ pages 91–97. ACM Press. [https://dl.acm.org/doi/10.1145/3576882.3617917](https://dl.acm.org/doi/10.1145/3576882.3617917)
 

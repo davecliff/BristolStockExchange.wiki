@@ -60,3 +60,4 @@ This wiki started out as a verbatim copy of that user-guide, ported over to the 
 
 [References & Further Reading](https://github.com/davecliff/BristolStockExchange/wiki/References-and-Further-Reading)
 
+[Peer-Reviewed Research Papers Using BSE](https://github.com/davecliff/BristolStockExchange/wiki/References-and-Further-Reading)

@@ -52,6 +52,8 @@ This wiki started out as a verbatim copy of that user-guide, ported over to the 
 
 [6. BSE output files](https://github.com/davecliff/BristolStockExchange/wiki/6.-BSE-output-files)
 
+[7. Using real-world asset-price time-series](https://github.com/davecliff/BristolStockExchange/wiki/7.-Using-real‐world-price-time‐series)
+
 [Bugs, Issues, and other Features](https://github.com/davecliff/BristolStockExchange/wiki/Bugs,-Known-Issues,-and-Other-Novel-Features)
 
 [Footnote: How realistic is all this?](https://github.com/davecliff/BristolStockExchange/wiki/Footnote:-How-realistic-is-all-this%3F)

@@ -43,7 +43,7 @@ This wiki started out as a verbatim copy of that user-guide, ported over to the 
 
 * [3.14 Robot "ZIPDE"](https://github.com/davecliff/BristolStockExchange/wiki/3.14-Robot-%22ZIPDE%22)
 
-* [3.15 Robots "PT1" and "PT2"](https://github.com/davecliff/BristolStockExchange/wiki/3.15-Robot-%22MMM%22)
+* [3.15 Robots "PT1" and "PT2"](https://github.com/davecliff/BristolStockExchange/wiki/3.15-Robots-%22PT1%22-and-%22PT2%22)
 
 
 [4. Altering the Market Supply and Demand](https://github.com/davecliff/BristolStockExchange/wiki/4.-Altering-the-market-supply-and-demand)
